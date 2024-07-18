@@ -12,7 +12,7 @@ Welcome to the Fact Cat App Wiki! This Wiki provides all the information you nee
 
 ## Introduction
 
-Fact Cat App is an application designed to provide interesting facts about cats. Users can search for specific facts, view a history of facts they have seen, and take quizzes based on these facts.
+Fact Cat App is an application designed to provide interesting facts about cats. Users can search for specific facts,and view a history of facts they have seen.
 
 ## Architecture
 
