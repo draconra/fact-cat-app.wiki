@@ -5,11 +5,10 @@ The Fact Cat App is designed with a modular architecture to ensure scalability, 
 The application is divided into multiple modules, each responsible for a specific feature or layer of the app. The key modules are:
 
 - `app`: The main application module, which serves as the entry point of the application.
-- `core`: Contains shared resources and utilities used across the app.
-- `feature-home`: Responsible for the home screen functionality.
-- `feature-history`: Manages the fact history screen.
-- `feature-search`: Handles the search functionality.
-- `feature-quiz`: Manages the quiz feature.
+- `Core`: Contains shared resources and utilities used across the app.
+- `Fact`: Responsible for the home screen functionality.
+- `History`: Manages the fact history screen.
+- `Search`: Handles the search functionality.
 
 ## Layers
 
