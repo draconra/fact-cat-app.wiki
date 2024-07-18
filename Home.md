@@ -1,5 +1,3 @@
-# Fact Cat App
-
 Welcome to the Fact Cat App Wiki! This Wiki provides all the information you need to understand and work with the project.
 
 ## Contents
