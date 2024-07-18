@@ -77,6 +77,3 @@ If you encounter any issues:
 3. Reach out to the project maintainers via GitHub.
 
 By following these steps, you should be able to set up and run the Fact Cat App on your local development environment. Happy coding!
-```
-
-Let me know if you need any additional sections or further details!
