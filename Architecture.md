@@ -5,10 +5,11 @@ The Fact Cat App is designed with a modular architecture to ensure scalability, 
 The application is divided into multiple modules, each responsible for a specific feature or layer of the app. The key modules are:
 
 - `app`: The main application module, which serves as the entry point of the application.
-- `Core`: Contains shared resources and utilities used across the app.
-- `Fact`: Responsible for the home screen functionality.
-- `History`: Manages the fact history screen.
-- `Search`: Handles the search functionality.
+- `core`: Contains shared resources and utilities used across the app.
+- `feature-home`: Responsible for the home screen functionality.
+- `feature-history`: Manages the fact history screen.
+- `feature-search`: Handles the search functionality.
+- `feature-quiz`: Manages the quiz feature.
 
 ## Layers
 
@@ -26,7 +27,7 @@ The architecture follows a clean architecture approach, separating the code into
 ### Data Layer
 
 - **Repositories**: Repositories provide a clean API for data access to the rest of the app. They handle data operations and abstract the underlying data sources.
-- **Data Sources**: This includes local data sources (e.g., Datastore) and remote data sources (e.g., Retrofit for network calls).
+- **Data Sources**: This includes local data sources (e.g., Room database) and remote data sources (e.g., Retrofit for network calls).
 
 ## Dependency Injection
 
@@ -38,7 +39,7 @@ Jetpack Navigation Component is used for handling navigation within the app. The
 
 ## Testing
 
-The project includes unit tests and UI tests to ensure the correctness of the application. Key testing libraries used are JUnit, MockK, etc.
+The project includes unit tests and UI tests to ensure the correctness of the application. Key testing libraries used are JUnit, MockK, and Espresso.
 
 ### Example
 
@@ -53,17 +54,19 @@ An example flow in the application:
 
 ## Diagram
 
-+---------------+ +---------------+ +---------------+ +---------------+
-| User | | ViewModel | | Use Case | | Repository |
-| Interaction | ---> | (StateFlow) | ---> | | ---> | |
-+---------------+ +---------------+ +---------------+ +---------------+
-^
-|
-v
-+---------------+
-| Data Sources |
-| (Network/DB) |
-+---------------+
+```
++---------------+        +---------------+        +---------------+        +---------------+
+|   User        |        |   ViewModel   |        |   Use Case    |        |   Repository  |
+|   Interaction |  --->  |   (StateFlow) |  --->  |               |  --->  |               |
++---------------+        +---------------+        +---------------+        +---------------+
+                                                                                ^
+                                                                                |
+                                                                                v
+                                                                          +---------------+
+                                                                          | Data Sources  |
+                                                                          | (Network/DB)  |
+                                                                          +---------------+
+```
 
 For more details on each module and layer, refer to the specific sections in this Wiki.
-
+```
