@@ -7,6 +7,7 @@ Welcome to the Fact Cat App Wiki! This Wiki provides all the information you nee
 - [Future Development](#future-development)
 - [Libraries Used](#libraries-used)
 - [Setup Instructions](#setup-instructions)
+- [Workflow](#workflow)
 - [Contributing](#contributing)
 
 ## Introduction
@@ -36,6 +37,12 @@ This section lists and describes the libraries used in the project.
 Instructions on how to set up the project locally.
 
 [Read more](Setup-Instructions)
+
+## Workflow
+
+Explain workflow action for specific automation.
+
+[Read more](Workflow)
 
 ## Contributing
 
