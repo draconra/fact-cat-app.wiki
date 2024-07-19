@@ -4,6 +4,7 @@ Welcome to the Fact Cat App Wiki! This Wiki provides all the information you nee
 
 - [Introduction](#introduction)
 - [Architecture](#architecture)
+- [Future Development] (#Future-Development)
 - [Libraries Used](#libraries-used)
 - [Setup Instructions](#setup-instructions)
 - [Contributing](#contributing)
@@ -17,6 +18,12 @@ Fact Cat App is an application designed to provide interesting facts about cats.
 The architecture section provides an overview of the project's architecture, including the key components and their interactions.
 
 [Read more](Architecture)
+
+## Future Development
+
+We have some exciting features planned for future development to enhance the user experience and expand the functionality of the Fact Cat App.
+
+[Read more](Future-Development)
 
 ## Libraries Used
 
