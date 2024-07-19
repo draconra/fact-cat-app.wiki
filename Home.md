@@ -4,7 +4,7 @@ Welcome to the Fact Cat App Wiki! This Wiki provides all the information you nee
 
 - [Introduction](#introduction)
 - [Architecture](#architecture)
-- [Future Development] (#future-development)
+- [Future Development](#future-development)
 - [Libraries Used](#libraries-used)
 - [Setup Instructions](#setup-instructions)
 - [Contributing](#contributing)
